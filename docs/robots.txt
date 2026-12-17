@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tahuq.github.io/liroj-secret-map/sitemap.xml
